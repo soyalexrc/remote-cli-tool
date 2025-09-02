@@ -1,0 +1,28 @@
+{
+  "environments": {
+    "staging": {
+      "server": "10.0.1.100",
+      "site": "MyApp-Staging",
+      "appPool": "MyApp-Staging-Pool",
+      "url": "https://myapp-staging.company.com/health"
+    },
+    "production": {
+      "server": "10.0.1.100",
+      "site": "MyApp-Production",
+      "appPool": "MyApp-Production-Pool",
+      "url": "https://myapp.company.com/health"
+    }
+  },
+  "buildPath": "./dist",
+  "preserveFiles": [
+    "web.config",
+    "appsettings.json",
+    "appsettings.Production.json",
+    "connectionStrings.config"
+  ],
+  "backupRetention": 5,
+  "healthCheck": {
+    "timeout": 30000,
+    "retries": 3
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "environments": {
+    "staging": {
+      "server": "172.24.16.6",
+      "site": "dev-miclaro.claropr.com",
+      "appPool": "dev-miclaro.claropr.com"
+    },
+    "production": {
+      "server": "10.0.1.100",
+      "site": "MyApp-Production",
+      "appPool": "MyApp-Production-Pool"
+    }
+  },
+  "buildPath": "./dist",
+  "dotNetBuildPath": "./bin/Release/net6.0/publish",
+  "_comment": "Actualiza estas rutas con las correctas de tu proyecto:",
+  "preserveFiles": [
+    "web.config",
+    "appsettings.json",
+    "appsettings.Production.json",
+    "connectionStrings.config"
+  ],
+  "_alternatives": {
+    "buildPath_options": [
+      "./dist",
+      "./build",
+      "./wwwroot",
+      "./client/dist",
+      "./src/build"
+    ],
+    "dotNetBuildPath_options": [
+      "./bin/Release/net6.0/publish",
+      "./bin/Debug/net6.0/publish",
+      "./publish"
+    ]
+  },
+  "backupRetention": 5,
+  "healthCheck": {
+    "url": "https://myapp.company.com/health",
+    "timeout": 30000
+  }
+}
